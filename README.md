@@ -251,8 +251,33 @@ https://github.com/user-attachments/assets/4de36712-9cbb-4784-ad60-47decb019ef7
  
 Чисто технически я каждый день добавляю и изменяю что то, но показать что то дельного не особо могу из за того что это мелкие вещи и требуют накопления контента на показ
 
+<div align="center">
 <img width="793" height="463" alt="изображение" src="https://github.com/user-attachments/assets/d9947ef7-1c91-48ee-a0a0-ea71aed5eefb" />
 <img width="778" height="762" alt="изображение" src="https://github.com/user-attachments/assets/55c6180a-7b7c-47d7-b000-184ab9adb1c8" />
 <img width="628" height="704" alt="изображение" src="https://github.com/user-attachments/assets/53022484-e5b4-49b4-bde9-8d0f0dcd969a" />
 <img width="934" height="666" alt="изображение" src="https://github.com/user-attachments/assets/2f8b013f-555d-4378-8561-04f377831977" />
 <img width="1033" height="569" alt="изображение" src="https://github.com/user-attachments/assets/f71a422f-72ae-484d-821b-fd7bd855e044" />
+</div>
+
+*22.11.2026 17:06*
+
+Если сегодня я доделаю обнову и Денис будет жив сегодня то наверное получим с ним стрим Очевида
+
+<div align="center">
+<img width="797" height="820" alt="изображение" src="https://github.com/user-attachments/assets/9ad80256-28a8-4ba5-b7f9-834e8bc0a1a5" />
+<img width="1333" height="612" alt="изображение" src="https://github.com/user-attachments/assets/7ed2b5ec-efcc-468f-b99f-bafa4dd9e232" />
+<img width="791" height="608" alt="изображение" src="https://github.com/user-attachments/assets/b5a80078-d5c2-4350-8624-14af80cafff5" />
+<img width="368" height="481" alt="изображение" src="https://github.com/user-attachments/assets/f2e4c8bd-d5c0-4a0c-972a-970c9753183d" />
+<img width="766" height="574" alt="изображение" src="https://github.com/user-attachments/assets/0b8582d8-48cc-43f3-af6d-f746acde2a13" />
+</div>
+
+*22.11.2026 19:19*
+
+Словом обнова готова ждём Дениса. А ну и да гитхаб реально ускоряет разработку из за чего мелкие обновы выходят раз в день
+<div align="center">
+<img width="1363" height="877" alt="изображение" src="https://github.com/user-attachments/assets/d0c8d527-fda5-4435-946f-da3e6552d1f2" />
+</div>
+
+*28.11.2026 21:31*
+
+Словом я определился с концовками. Будет где то 4-5 концовок. Первые 3 зависят от переговоров с Президентом США. И последние 2 условно секретные. Кому интересно вот мягкие спойлеры: От зависимости разговора с президентом мы получаем его разное мнение об обстановке в США из за чего может начаться война Прогресс и США, или начинается что то тип холодной войны там где будут участвовать в прокси войнах те самые поселения которые мы посещали или закончится слиянием США в Прогресс. Из секретных есть простая в выполнении и сложная. Простая нужно просто сделать что то с кем то, а вот сложная требует выполнение поочерёдно определённый квестов (чисто сюжетно эта концовка является наихудшей и одновременно наилучшей для разный сторон)
