@@ -84,9 +84,9 @@
 
 <div align="center">
 
-<img width="640" height="494" alt="image" src="https://github.com/user-attachments/assets/ecce62fe-9ba6-4638-bc1d-242815278720" />
-<img width="738" height="460" alt="image" src="https://github.com/user-attachments/assets/43e50b83-67ab-4d46-a8e7-e009286e5d15" />
-<img width="649" height="337" alt="image" src="https://github.com/user-attachments/assets/5c32d91b-270c-4b37-aa96-d73a0304ded4" />
+<img width="500" height="500" alt="image" src="https://github.com/user-attachments/assets/ecce62fe-9ba6-4638-bc1d-242815278720" />
+<img width="500" height="500" alt="image" src="https://github.com/user-attachments/assets/43e50b83-67ab-4d46-a8e7-e009286e5d15" />
+<img width="500" height="500" alt="image" src="https://github.com/user-attachments/assets/5c32d91b-270c-4b37-aa96-d73a0304ded4" />
 
 </div>
 
@@ -96,9 +96,9 @@
 
 <div align="center">
  
-<img width="350" height="417" alt="image" src="https://github.com/user-attachments/assets/c9786d07-fc15-4ea3-8cfb-689c2a9b3a05" />
-<img width="399" height="512" alt="image" src="https://github.com/user-attachments/assets/9838f3f6-7783-4a02-b075-9dc96b623395" />
-<img width="350" height="417" alt="image" src="https://github.com/user-attachments/assets/436579fc-e371-45ae-97d4-f1e6fe2f6e02" />
+<img width="500" height="500" alt="image" src="https://github.com/user-attachments/assets/c9786d07-fc15-4ea3-8cfb-689c2a9b3a05" />
+<img width="500" height="500" alt="image" src="https://github.com/user-attachments/assets/9838f3f6-7783-4a02-b075-9dc96b623395" />
+<img width="500" height="500" alt="image" src="https://github.com/user-attachments/assets/436579fc-e371-45ae-97d4-f1e6fe2f6e02" />
 
 </div>
 
@@ -111,8 +111,8 @@
 
 <div align="center">
  
-<img width="768" height="503" alt="image" src="https://github.com/user-attachments/assets/6a02e566-6daf-4793-8ec0-55e17482fc83" />
-<img width="768" height="532" alt="image" src="https://github.com/user-attachments/assets/fc2a8e13-31c9-47fa-8cfc-844e20f39ade" />
+<img width="500" height="500" alt="image" src="https://github.com/user-attachments/assets/6a02e566-6daf-4793-8ec0-55e17482fc83" />
+<img width="500" height="500" alt="image" src="https://github.com/user-attachments/assets/fc2a8e13-31c9-47fa-8cfc-844e20f39ade" />
 
 </div>
 
@@ -122,7 +122,7 @@
 
 <div align="center">
  
-<img width="350" height="417" alt="image" src="https://github.com/user-attachments/assets/0cb074f3-6c6f-4231-923a-8b5cdd999bbd" />
+<img width="500" height="500" alt="image" src="https://github.com/user-attachments/assets/0cb074f3-6c6f-4231-923a-8b5cdd999bbd" />
 
 </div>
 
@@ -132,8 +132,8 @@
 
 <div align="center">
 
-<img width="350" height="417" alt="image" src="https://github.com/user-attachments/assets/279ee87a-d592-4321-aca3-87d4648b236c" />
-<img width="350" height="417" alt="image" src="https://github.com/user-attachments/assets/ac70f0bf-21fb-4262-ae00-73b61366db4b" />
+<img width="500" height="500" alt="image" src="https://github.com/user-attachments/assets/279ee87a-d592-4321-aca3-87d4648b236c" />
+<img width="500" height="500" alt="image" src="https://github.com/user-attachments/assets/ac70f0bf-21fb-4262-ae00-73b61366db4b" />
 
 </div>
 
@@ -144,7 +144,7 @@
 
 <div align="center">
 
-<img width="1024" height="616" alt="image" src="https://github.com/user-attachments/assets/18f5a983-3dca-43a0-9a50-707844429e7d" />
+<img width="500" height="500" alt="image" src="https://github.com/user-attachments/assets/18f5a983-3dca-43a0-9a50-707844429e7d" />
 
 </div>
 
@@ -152,8 +152,8 @@
 
 <div align="center">
 
-<img width="512" height="506" alt="image" src="https://github.com/user-attachments/assets/ba37e8b3-6b02-42a6-b184-e98410e3f7cd" />
-<img width="512" height="495" alt="image" src="https://github.com/user-attachments/assets/c6dc9425-7f4e-4f13-8407-11098cacace9" />
+<img width="500" height="500" alt="image" src="https://github.com/user-attachments/assets/ba37e8b3-6b02-42a6-b184-e98410e3f7cd" />
+<img width="500" height="500" alt="image" src="https://github.com/user-attachments/assets/c6dc9425-7f4e-4f13-8407-11098cacace9" />
 
 </div>
 
@@ -192,9 +192,9 @@
 
 <div align="center">
 
-<img width="805" height="611" alt="изображение" src="https://github.com/user-attachments/assets/e3b253fc-ccc3-4447-bc87-cbc3bd111380" />
-<img width="801" height="611" alt="изображение" src="https://github.com/user-attachments/assets/bfab9f78-c492-45ee-8735-e2329be85e8f" />
-<img width="800" height="514" alt="изображение" src="https://github.com/user-attachments/assets/99097ef8-00a8-4ed5-96ba-3d9e64558dd4" />
+<img width="500" height="500" alt="изображение" src="https://github.com/user-attachments/assets/e3b253fc-ccc3-4447-bc87-cbc3bd111380" />
+<img width="500" height="500" alt="изображение" src="https://github.com/user-attachments/assets/bfab9f78-c492-45ee-8735-e2329be85e8f" />
+<img width="500" height="500" alt="изображение" src="https://github.com/user-attachments/assets/99097ef8-00a8-4ed5-96ba-3d9e64558dd4" />
 
 </div>
 
@@ -204,7 +204,7 @@
 
 <div align="center">
  
-<img width="850" height="452" alt="image" src="https://github.com/user-attachments/assets/39210897-3a91-4cfc-9c33-df1fbfcc804b" />
+<img width="500" height="500" alt="image" src="https://github.com/user-attachments/assets/39210897-3a91-4cfc-9c33-df1fbfcc804b" />
 
 </div>
 
@@ -224,14 +224,14 @@
 
 <div align="center">
 
-<img width="770" height="716" alt="изображение" src="https://github.com/user-attachments/assets/aaacd337-ff42-4cec-8bf6-e489b36b2943" />
-<img width="600" height="478" alt="изображение" src="https://github.com/user-attachments/assets/3c06e89a-1011-4a91-8208-1ee45836504d" />
-<img width="1127" height="765" alt="изображение" src="https://github.com/user-attachments/assets/01499d48-141d-400b-9600-88ddb26c44c3" />
-<img width="787" height="598" alt="изображение" src="https://github.com/user-attachments/assets/8dcf231f-e700-4255-81d5-239dbf413466" />
-<img width="726" height="565" alt="изображение" src="https://github.com/user-attachments/assets/a5c415d7-f69f-47ec-84f8-58940448b224" />
-<img width="485" height="340" alt="изображение" src="https://github.com/user-attachments/assets/e238cc33-adff-4420-bad5-fd0f3792702c" />
-<img width="1254" height="453" alt="изображение" src="https://github.com/user-attachments/assets/d0c0f45a-6ec5-461d-9a74-2ee4ac12ed82" />
-<img width="941" height="230" alt="изображение" src="https://github.com/user-attachments/assets/12690b5d-e27d-4604-b570-cce6df7e96fe" />
+<img width="500" height="500" alt="изображение" src="https://github.com/user-attachments/assets/aaacd337-ff42-4cec-8bf6-e489b36b2943" />
+<img width="500" height="500" alt="изображение" src="https://github.com/user-attachments/assets/3c06e89a-1011-4a91-8208-1ee45836504d" />
+<img width="500" height="500" alt="изображение" src="https://github.com/user-attachments/assets/01499d48-141d-400b-9600-88ddb26c44c3" />
+<img width="500" height="500" alt="изображение" src="https://github.com/user-attachments/assets/8dcf231f-e700-4255-81d5-239dbf413466" />
+<img width="500" height="500" alt="изображение" src="https://github.com/user-attachments/assets/a5c415d7-f69f-47ec-84f8-58940448b224" />
+<img width="500" height="500" alt="изображение" src="https://github.com/user-attachments/assets/e238cc33-adff-4420-bad5-fd0f3792702c" />
+<img width="500" height="500" alt="изображение" src="https://github.com/user-attachments/assets/d0c0f45a-6ec5-461d-9a74-2ee4ac12ed82" />
+<img width="500" height="500" alt="изображение" src="https://github.com/user-attachments/assets/12690b5d-e27d-4604-b570-cce6df7e96fe" />
 
 </div>
 
@@ -239,9 +239,9 @@
 
 <div align="center">
 
-<img width="834" height="524" alt="изображение" src="https://github.com/user-attachments/assets/2d387dd6-b6cf-46d9-91fc-7667f7e05160" />
-<img width="640" height="401" alt="изображение" src="https://github.com/user-attachments/assets/8c0cd0e6-1bfb-47e4-be5b-38f5613d81f5" />
-<img width="697" height="561" alt="изображение" src="https://github.com/user-attachments/assets/34c31c6f-0eca-4461-b26d-b69c771da78f" />
+<img width="500" height="500" alt="изображение" src="https://github.com/user-attachments/assets/2d387dd6-b6cf-46d9-91fc-7667f7e05160" />
+<img width="500" height="500" alt="изображение" src="https://github.com/user-attachments/assets/8c0cd0e6-1bfb-47e4-be5b-38f5613d81f5" />
+<img width="500" height="500" alt="изображение" src="https://github.com/user-attachments/assets/34c31c6f-0eca-4461-b26d-b69c771da78f" />
 
 https://github.com/user-attachments/assets/4de36712-9cbb-4784-ad60-47decb019ef7
 
@@ -252,11 +252,11 @@ https://github.com/user-attachments/assets/4de36712-9cbb-4784-ad60-47decb019ef7
 Чисто технически я каждый день добавляю и изменяю что то, но показать что то дельного не особо могу из за того что это мелкие вещи и требуют накопления контента на показ
 
 <div align="center">
-<img width="793" height="463" alt="изображение" src="https://github.com/user-attachments/assets/d9947ef7-1c91-48ee-a0a0-ea71aed5eefb" />
-<img width="778" height="762" alt="изображение" src="https://github.com/user-attachments/assets/55c6180a-7b7c-47d7-b000-184ab9adb1c8" />
-<img width="628" height="704" alt="изображение" src="https://github.com/user-attachments/assets/53022484-e5b4-49b4-bde9-8d0f0dcd969a" />
-<img width="934" height="666" alt="изображение" src="https://github.com/user-attachments/assets/2f8b013f-555d-4378-8561-04f377831977" />
-<img width="1033" height="569" alt="изображение" src="https://github.com/user-attachments/assets/f71a422f-72ae-484d-821b-fd7bd855e044" />
+<img width="500" height="500" alt="изображение" src="https://github.com/user-attachments/assets/d9947ef7-1c91-48ee-a0a0-ea71aed5eefb" />
+<img width="500" height="500" alt="изображение" src="https://github.com/user-attachments/assets/55c6180a-7b7c-47d7-b000-184ab9adb1c8" />
+<img width="500" height="500" alt="изображение" src="https://github.com/user-attachments/assets/53022484-e5b4-49b4-bde9-8d0f0dcd969a" />
+<img width="500" height="500" alt="изображение" src="https://github.com/user-attachments/assets/2f8b013f-555d-4378-8561-04f377831977" />
+<img width="500" height="500" alt="изображение" src="https://github.com/user-attachments/assets/f71a422f-72ae-484d-821b-fd7bd855e044" />
 </div>
 
 *22.11.2026 17:06*
@@ -264,18 +264,18 @@ https://github.com/user-attachments/assets/4de36712-9cbb-4784-ad60-47decb019ef7
 Если сегодня я доделаю обнову и Денис будет жив сегодня то наверное получим с ним стрим Очевида
 
 <div align="center">
-<img width="797" height="820" alt="изображение" src="https://github.com/user-attachments/assets/9ad80256-28a8-4ba5-b7f9-834e8bc0a1a5" />
-<img width="1333" height="612" alt="изображение" src="https://github.com/user-attachments/assets/7ed2b5ec-efcc-468f-b99f-bafa4dd9e232" />
-<img width="791" height="608" alt="изображение" src="https://github.com/user-attachments/assets/b5a80078-d5c2-4350-8624-14af80cafff5" />
-<img width="368" height="481" alt="изображение" src="https://github.com/user-attachments/assets/f2e4c8bd-d5c0-4a0c-972a-970c9753183d" />
-<img width="766" height="574" alt="изображение" src="https://github.com/user-attachments/assets/0b8582d8-48cc-43f3-af6d-f746acde2a13" />
+<img width="500" height="500" alt="изображение" src="https://github.com/user-attachments/assets/9ad80256-28a8-4ba5-b7f9-834e8bc0a1a5" />
+<img width="500" height="500" alt="изображение" src="https://github.com/user-attachments/assets/7ed2b5ec-efcc-468f-b99f-bafa4dd9e232" />
+<img width="500" height="500" alt="изображение" src="https://github.com/user-attachments/assets/b5a80078-d5c2-4350-8624-14af80cafff5" />
+<img width="500" height="500" alt="изображение" src="https://github.com/user-attachments/assets/f2e4c8bd-d5c0-4a0c-972a-970c9753183d" />
+<img width="500" height="500" alt="изображение" src="https://github.com/user-attachments/assets/0b8582d8-48cc-43f3-af6d-f746acde2a13" />
 </div>
 
 *22.11.2026 19:19*
 
 Словом обнова готова ждём Дениса. А ну и да гитхаб реально ускоряет разработку из за чего мелкие обновы выходят раз в день
 <div align="center">
-<img width="1363" height="877" alt="изображение" src="https://github.com/user-attachments/assets/d0c8d527-fda5-4435-946f-da3e6552d1f2" />
+<img width="500" height="500" alt="изображение" src="https://github.com/user-attachments/assets/d0c8d527-fda5-4435-946f-da3e6552d1f2" />
 </div>
 
 *28.11.2026 21:31*
