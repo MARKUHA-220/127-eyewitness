@@ -1,4 +1,7 @@
-<h1 align="center">127 Очевидец</h1>
+<div align="center">
+<h1>127 Очевидец</h1>
+<img width="1100" height="600" alt="Dr_K_was_probably_so_cool" src="https://github.com/user-attachments/assets/0fe25ffe-3553-44a2-9d7d-0bcb2f148979" />
+</div>
 
 <div align="center">
  
@@ -8,7 +11,7 @@
 ![Issues](https://img.shields.io/github/issues/MARKUHA-220/127-eyewitness)
 ![Last Commit](https://img.shields.io/github/last-commit/MARKUHA-220/127-eyewitness)
 --
- </div>
+</div>
 
 
 Это репозиторий русскоязычной игры Очевидец во вселенной 127, так же является продолжением игры Первая кровь. Игра основана на игре ███████: я стилизовал игру в стиле "А что если", поддерживаю (покамись) активные обновления и добавляю свой собственный уникальный контент. игра разрабатывается с 28.04.2025
