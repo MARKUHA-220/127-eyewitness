@@ -302,8 +302,8 @@ null,
 {"id":300,"expanded":false,"name":"SSP-Лоялист-США-New-7-Трайсер","order":252,"parentId":297,"scrollX":2518.6666666666665,"scrollY":3001.3333333333335},
 {"id":301,"expanded":true,"name":"SSP-Лоялист-США-New-7-Тонг-Внутри","order":251,"parentId":299,"scrollX":2581.090909090909,"scrollY":1082.1818181818182},
 {"id":302,"expanded":false,"name":"SSP-Лоялист-США-New-7-Трайсер-низ","order":253,"parentId":300,"scrollX":6552,"scrollY":3656},
-{"id":303,"expanded":true,"name":"SSP-Лоялист-США-New-8-1","order":254,"parentId":275,"scrollX":7785.599999999999,"scrollY":4387.2},
-{"id":304,"expanded":true,"name":"SSP-Лоялист-США-New-8-2","order":256,"parentId":275,"scrollX":7785.599999999999,"scrollY":6336},
-{"id":305,"expanded":true,"name":"SSP-Лоялист-США-New-8-1-квартиры","order":255,"parentId":303,"scrollX":1638,"scrollY":914},
-{"id":306,"expanded":true,"name":"SSP-Лоялист-США-New-8-2-больница","order":257,"parentId":304,"scrollX":1622,"scrollY":1066}
+{"id":303,"expanded":true,"name":"SSP-Лоялист-США-New-8-1","order":254,"parentId":275,"scrollX":6726.857142857142,"scrollY":4388.571428571428},
+{"id":304,"expanded":true,"name":"SSP-Лоялист-США-New-8-2","order":256,"parentId":275,"scrollX":6480,"scrollY":4837.714285714285},
+{"id":305,"expanded":true,"name":"SSP-Лоялист-США-New-8-1-квартиры","order":255,"parentId":303,"scrollX":5616,"scrollY":3133.7142857142853},
+{"id":306,"expanded":true,"name":"SSP-Лоялист-США-New-8-2-больница","order":257,"parentId":304,"scrollX":5616,"scrollY":3133.7142857142853}
 ]
