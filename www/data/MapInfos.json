@@ -282,7 +282,7 @@ null,
 {"id":280,"expanded":true,"name":"SSP-Лоялист-США-New-Мед","order":232,"parentId":278,"scrollX":1411.2,"scrollY":1333.2},
 {"id":281,"expanded":true,"name":"SSP-Лоялист-США-New-TSC","order":233,"parentId":278,"scrollX":2184,"scrollY":1294.8},
 {"id":282,"expanded":true,"name":"SSP-Лоялист-Дом","order":234,"parentId":278,"scrollX":1608,"scrollY":1066.8},
-{"id":283,"expanded":false,"name":"SSP-Лоялист-США-New-3","order":236,"parentId":275,"scrollX":6724.799999999999,"scrollY":3733.2},
+{"id":283,"expanded":false,"name":"SSP-Лоялист-США-New-3","order":236,"parentId":275,"scrollX":6724,"scrollY":3734},
 {"id":284,"expanded":true,"name":"SSP-Лоялист-США-New-Сад","order":235,"parentId":278,"scrollX":1608,"scrollY":1294.8},
 {"id":285,"expanded":true,"name":"SSP-Лоялист-США-New-бункер","order":237,"parentId":283,"scrollX":2808,"scrollY":3733.2},
 {"id":286,"expanded":false,"name":"SSP-Лоялист-США-New-4","order":238,"parentId":275,"scrollX":4848,"scrollY":7904.4},
@@ -307,6 +307,6 @@ null,
 {"id":305,"expanded":true,"name":"SSP-Лоялист-США-New-8-1-квартиры","order":255,"parentId":303,"scrollX":2808,"scrollY":1566.8571428571427},
 {"id":306,"expanded":true,"name":"SSP-Лоялист-США-New-8-2-больница","order":257,"parentId":304,"scrollX":2808,"scrollY":1566.8571428571427},
 {"id":307,"expanded":true,"name":"SSP-Лоялист-США-New-8-2-канализация","order":258,"parentId":304,"scrollX":2808,"scrollY":1566.8571428571427},
-{"id":308,"expanded":true,"name":"SSP-Лоялист-США-New-8-2-TSC","order":259,"parentId":307,"scrollX":2808,"scrollY":1566.8571428571427},
-{"id":309,"expanded":true,"name":"SSP-Лоялист-США-New-8-2-TSC","order":260,"parentId":308,"scrollX":2780.5714285714284,"scrollY":2033.142857142857}
+{"id":308,"expanded":true,"name":"SSP-Лоялист-США-New-8-2-TSC","order":259,"parentId":307,"scrollX":1622,"scrollY":1726},
+{"id":309,"expanded":true,"name":"SSP-Лоялист-США-New-8-2-TSC","order":260,"parentId":308,"scrollX":1978,"scrollY":1274}
 ]
